@@ -46,5 +46,5 @@ PLAN.md             见 foo_hemusic/PLAN.md
 
 ## 许可
 
-- 本项目代码以 **GPL-3.0** 授权，见 [`LICENSE`](./LICENSE)。
+- 本项目原创代码以 **NO CLAUDE Reciprocal License 1.0** 授权，见 [`LICENSE`](./LICENSE)。
 - 第三方：foobar2000 SDK 适用其自身许可（`sdk-license.txt`）；WTL 适用 Microsoft Public License (MS-PL)。
